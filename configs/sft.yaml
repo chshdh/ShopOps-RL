@@ -1,0 +1,12 @@
+model_name: Qwen/Qwen2.5-1.5B
+epochs: 2
+lr: 1.5e-4
+batch_size: 4
+grad_accum: 4
+lora_r: 16
+lora_alpha: 32
+max_seq_len: 2048
+seed: 42
+train_path: data/sft_train.jsonl
+val_path: data/val.jsonl
+output_dir: outputs/sft
